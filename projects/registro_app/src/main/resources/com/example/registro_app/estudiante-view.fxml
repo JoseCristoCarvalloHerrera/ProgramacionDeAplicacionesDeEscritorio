@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="372.0" spacing="5.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.registro_app.controllers.EstudianteController">
+   <children>
+      <Label text="Nombres" />
+      <TextField fx:id="txtNombres" promptText="Jose Andres" />
+      <Label layoutX="10.0" layoutY="10.0" text="Apellidos" />
+      <TextField fx:id="txtApellidos" layoutX="10.0" layoutY="27.0" promptText="Zepeda Grijalva " />
+      <Label layoutX="10.0" layoutY="53.0" text="Carrera" />
+      <TextField fx:id="txtCarrera" layoutX="10.0" layoutY="70.0" />
+      <Label layoutX="10.0" layoutY="95.0" text="Fecha Nacimiento" />
+      <DatePicker fx:id="dpFechaNac" promptText="Seleccione la fecha de Nacimiento" />
+      <CheckBox fx:id="chkTieneBeca" mnemonicParsing="false" text="Tiene Beca" />
+      <Button fx:id="btnAgregar" mnemonicParsing="false" text="Agregar" onAction="#guardarOnClick" />
+      <Label fx:id="lblRegistros" text="Registros Guardados: 0" />
+   </children>
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
+</VBox>
